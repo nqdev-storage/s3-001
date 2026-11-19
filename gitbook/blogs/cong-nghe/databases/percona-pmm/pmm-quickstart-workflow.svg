@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-label="PMM Quickstart workflow">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#444"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; }
+    .title { font-size: 20px; font-weight: bold; fill: #111; }
+    .label { font-size: 14px; font-weight: bold; fill: #111; }
+    .sub { font-size: 12px; fill: #444; }
+  </style>
+  <rect width="960" height="360" fill="#ffffff"/>
+  <text x="480" y="34" class="title" text-anchor="middle">PMM Quickstart workflow</text>
+
+  <g>
+    <rect x="30" y="90" width="200" height="150" rx="12" fill="#fff7e6" stroke="#f0a202"/>
+    <text x="130" y="120" class="label" text-anchor="middle">1. PMM Server</text>
+    <text x="130" y="155" class="sub" text-anchor="middle">Docker / Podman</text>
+    <text x="130" y="180" class="sub" text-anchor="middle">curl get/pmm | bash</text>
+    <text x="130" y="205" class="sub" text-anchor="middle">https://&lt;server-ip&gt;</text>
+  </g>
+
+  <g>
+    <rect x="270" y="90" width="200" height="150" rx="12" fill="#f4f9f4" stroke="#3f9c3f"/>
+    <text x="370" y="120" class="label" text-anchor="middle">2. PMM Client</text>
+    <text x="370" y="155" class="sub" text-anchor="middle">pmm-client</text>
+    <text x="370" y="180" class="sub" text-anchor="middle">pmm-admin config</text>
+    <text x="370" y="205" class="sub" text-anchor="middle">server-url + token</text>
+  </g>
+
+  <g>
+    <rect x="510" y="90" width="200" height="150" rx="12" fill="#eef6ff" stroke="#4a89d8"/>
+    <text x="610" y="120" class="label" text-anchor="middle">3. Add service</text>
+    <text x="610" y="155" class="sub" text-anchor="middle">pmm-admin add</text>
+    <text x="610" y="180" class="sub" text-anchor="middle">mysql / postgresql</text>
+    <text x="610" y="205" class="sub" text-anchor="middle">mongodb / valkey</text>
+  </g>
+
+  <g>
+    <rect x="750" y="90" width="180" height="150" rx="12" fill="#f3f3f3" stroke="#666"/>
+    <text x="840" y="120" class="label" text-anchor="middle">4. QAN</text>
+    <text x="840" y="155" class="sub" text-anchor="middle">Query Analytics</text>
+    <text x="840" y="180" class="sub" text-anchor="middle">dashboards</text>
+    <text x="840" y="205" class="sub" text-anchor="middle">alerts / advisors</text>
+  </g>
+
+  <g stroke="#444" stroke-width="2">
+    <line x1="230" y1="165" x2="270" y2="165" marker-end="url(#arrow)"/>
+    <line x1="470" y1="165" x2="510" y2="165" marker-end="url(#arrow)"/>
+    <line x1="710" y1="165" x2="750" y2="165" marker-end="url(#arrow)"/>
+  </g>
+
+  <rect x="160" y="290" width="640" height="46" rx="10" fill="#fff" stroke="#999"/>
+  <text x="480" y="320" class="sub" text-anchor="middle">Production: trusted TLS certificate + service account token, không dùng --server-insecure-tls</text>
+</svg>
